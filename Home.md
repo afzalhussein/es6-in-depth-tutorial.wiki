@@ -1,0 +1,7 @@
+Welcome to the es6-in-depth-tutorial wiki!
+
+Topics covered in the course:
+- Javascript
+- ES6
+- BabelJS
+- Webpack
